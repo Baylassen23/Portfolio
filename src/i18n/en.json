@@ -1,0 +1,66 @@
+{
+  "nav": {
+    "skills": "Skills",
+    "experience": "Experience",
+    "projects": "Projects",
+    "contact": "Contact",
+    "hire": "Hire me"
+  },
+  "hero": {
+    "badge": "Open to opportunities",
+    "title1": "Software",
+    "title2": "Full-stack &",
+    "title3": "DevOps Engineer",
+    "sub": "Hi, I'm <strong>Elabed Baylassen</strong> — I build scalable web applications and automate CI/CD pipelines that ship faster and break less. Based in Ariana, Tunisia.",
+    "cta_work": "View my work",
+    "cta_contact": "Get in touch",
+    "cta_resume": "Download Resume",
+    "stat1_num": "5+",
+    "stat1_label": "Projects shipped",
+    "stat2_num": "4+",
+    "stat2_label": "Years experience",
+    "stat3_num": "10+",
+    "stat3_label": "Technologies"
+  },
+  "skills": {
+    "label": "What I bring to the table",
+    "title": "Technical Stack"
+  },
+  "experience": {
+    "label": "Where I've worked",
+    "title": "Professional Experience",
+    "impact": "Impact"
+  },
+  "projects": {
+    "label": "Things I've built",
+    "title": "Projects",
+    "preview": "Preview",
+    "tech": "Tech Stack"
+  },
+  "education": {
+    "label": "Academic background",
+    "title": "Education",
+    "lang_label": "Languages",
+    "native": "Native · C2",
+    "b2": "Professional · B2"
+  },
+  "contact": {
+    "label": "Let's work together",
+    "title": "Get in touch",
+    "sub": "I'm actively looking for a junior Full-stack or DevOps position. If you think I'd be a good fit, I'd love to hear from you.",
+    "name": "Your name",
+    "email": "Your email",
+    "company": "Company (optional)",
+    "subject": "Subject",
+    "message": "Your message",
+    "send": "Send message",
+    "sending": "Sending...",
+    "success": "Message sent! I'll get back to you within 24h.",
+    "error": "Send error. Please try again or reach out directly.",
+    "or": "or reach me directly"
+  },
+  "footer": {
+    "built": "Designed & built by",
+    "open": "Open to remote"
+  }
+}

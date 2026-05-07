@@ -1,0 +1,146 @@
+[
+  {
+    "id": "redboost",
+    "icon": "🚀",
+    "color": "purple",
+    "year": "2024–2025",
+    "title": {
+      "fr": "RedBoost — Plateforme Startup",
+      "en": "RedBoost — Startup Platform",
+      "ar": "ريدبوست — منصة الشركات الناشئة"
+    },
+    "description": {
+      "fr": "Plateforme full-stack reliant entrepreneurs, coachs et investisseurs. Système de coaching personnalisé pour startups aux stades idéation, lancement et croissance. Modules : gestion de profils, messagerie interne, suivi des sessions, connexions investisseurs.",
+      "en": "Full-stack platform connecting entrepreneurs, coaches and investors. Personalized coaching for startups at ideation, launch and growth stages. Modules: profiles, messaging, coaching sessions, investor connections.",
+      "ar": "منصة فول-ستاك تربط رواد الأعمال والمدربين والمستثمرين. نظام توجيه مخصص للشركات الناشئة في مراحل التفكير والإطلاق والنمو."
+    },
+    "stack": ["Full-stack", "Spring Boot", "Angular", "PostgreSQL"],
+    "impact": {
+      "fr": "Adoption réussie comme solution opérationnelle",
+      "en": "Successful adoption as an operational solution",
+      "ar": "اعتماد ناجح كحل تشغيلي"
+    },
+    "previewUrl": "",
+    "githubUrl": "https://github.com/baylassen-elabed"
+  },
+  {
+    "id": "dental",
+    "icon": "🦷",
+    "color": "teal",
+    "year": "2024–2025",
+    "title": {
+      "fr": "Gestion Prothésistes Dentaires",
+      "en": "Dental Prosthetists Platform",
+      "ar": "منصة إدارة طب الأسنان"
+    },
+    "description": {
+      "fr": "Plateforme web pour fluidifier la communication et le suivi des dossiers entre dentistes et prothésistes. Système d'échange d'informations et de suivi des demandes.",
+      "en": "Web platform streamlining communication and case tracking between dentists and prosthetists. Information exchange and request monitoring system.",
+      "ar": "منصة ويب لتبسيط التواصل وتتبع الحالات بين أطباء الأسنان وصانعي الأطقم."
+    },
+    "stack": ["Angular", "Spring Boot", "MySQL"],
+    "impact": {
+      "fr": "Meilleure traçabilité des cas, moins d'échanges manuels",
+      "en": "Improved case traceability, reduced manual exchanges",
+      "ar": "تحسين تتبع الحالات وتقليل التبادل اليدوي"
+    },
+    "previewUrl": "",
+    "githubUrl": "https://github.com/baylassen-elabed"
+  },
+  {
+    "id": "devops",
+    "icon": "⚙️",
+    "color": "amber",
+    "year": "Oct–Nov 2024",
+    "title": {
+      "fr": "Pipeline CI/CD DevOps",
+      "en": "DevOps CI/CD Pipeline",
+      "ar": "خط أنابيب CI/CD ديف أوبس"
+    },
+    "description": {
+      "fr": "Mise en place d'un pipeline CI/CD complet avec analyse de code et déploiement automatisé. Monitoring en temps réel via Grafana et Prometheus.",
+      "en": "Full CI/CD pipeline with automated code analysis and deployment. Real-time monitoring using Grafana and Prometheus. SonarQube for code quality.",
+      "ar": "خط أنابيب CI/CD كامل مع تحليل الكود التلقائي ورصد في الوقت الفعلي باستخدام Grafana و Prometheus."
+    },
+    "stack": ["Jenkins", "Docker", "Grafana", "Prometheus", "SonarQube", "Nexus"],
+    "impact": {
+      "fr": "Réduction des erreurs de déploiement, gain de temps équipe",
+      "en": "Reduced deployment errors, saved team time",
+      "ar": "تقليل أخطاء النشر وتوفير وقت الفريق"
+    },
+    "previewUrl": "",
+    "githubUrl": "https://github.com/baylassen-elabed"
+  },
+  {
+    "id": "fitness",
+    "icon": "🏋️",
+    "color": "green",
+    "year": "Oct–Nov 2024",
+    "title": {
+      "fr": "Fitness Hub — App Mobile",
+      "en": "Fitness Hub — Mobile App",
+      "ar": "فيتنس هب — تطبيق جوال"
+    },
+    "description": {
+      "fr": "Application Android en équipe pour la gestion d'une salle de sport. Fonctionnalités : gestion des membres, plannings, suivi des performances.",
+      "en": "Team-based Android app for gym management. Features: member management, schedules, and performance tracking.",
+      "ar": "تطبيق أندرويد لإدارة النادي الرياضي مع ميزات إدارة الأعضاء والجداول الزمنية."
+    },
+    "stack": ["Android Java", "SQLite", "Room"],
+    "impact": {
+      "fr": "Meilleure organisation interne pour clubs sportifs",
+      "en": "Enhanced internal organization for sports clubs",
+      "ar": "تحسين التنظيم الداخلي للأندية الرياضية"
+    },
+    "previewUrl": "",
+    "githubUrl": "https://github.com/baylassen-elabed"
+  },
+  {
+    "id": "events",
+    "icon": "🎭",
+    "color": "coral",
+    "year": "Fév–Mai 2023",
+    "title": {
+      "fr": "Gestion Événements Artistiques",
+      "en": "Artistic Events Manager",
+      "ar": "إدارة الفعاليات الفنية"
+    },
+    "description": {
+      "fr": "Application web pour organiser et planifier des événements artistiques. Modules : gestion des participants, inscriptions et logistique.",
+      "en": "Web application to organize and plan artistic events. Modules for participant management, registrations, and logistics.",
+      "ar": "تطبيق ويب لتنظيم وتخطيط الفعاليات الفنية مع إدارة المشاركين والتسجيلات."
+    },
+    "stack": ["Symfony", "JavaFX", "MySQL"],
+    "impact": {
+      "fr": "Suivi optimisé des événements, organisation simplifiée",
+      "en": "Optimized event tracking, simplified organization",
+      "ar": "تتبع محسّن للفعاليات وتنظيم مبسّط"
+    },
+    "previewUrl": "",
+    "githubUrl": "https://github.com/baylassen-elabed"
+  },
+  {
+    "id": "internship",
+    "icon": "📋",
+    "color": "blue",
+    "year": "Fév–Avr 2023",
+    "title": {
+      "fr": "Système Gestion Stages",
+      "en": "Internship Management System",
+      "ar": "نظام إدارة التدريب"
+    },
+    "description": {
+      "fr": "Application centralisant les candidatures de stage et leur suivi. Interface dédiée recruteurs et étudiants.",
+      "en": "Application to centralize internship applications and tracking. Dedicated interface for recruiters and students.",
+      "ar": "تطبيق لمركزة طلبات التدريب وتتبعها مع واجهة مخصصة للمجندين والطلاب."
+    },
+    "stack": ["Spring Boot", "Angular", "MySQL"],
+    "impact": {
+      "fr": "Processus de stage entièrement digitalisé",
+      "en": "Fully digitized internship process",
+      "ar": "رقمنة كاملة لعملية التدريب"
+    },
+    "previewUrl": "",
+    "githubUrl": "https://github.com/baylassen-elabed"
+  }
+]

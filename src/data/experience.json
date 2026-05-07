@@ -1,0 +1,67 @@
+[
+  {
+    "id": "redstart",
+    "icon": "💼",
+    "date": { "fr": "Juin–Sep 2025", "en": "Jun–Sep 2025", "ar": "يونيو–سبتمبر 2025" },
+    "role": { "fr": "Ingénieure Logiciel Junior", "en": "Junior Software Engineer", "ar": "مهندسة برمجيات مبتدئة" },
+    "company": "RedStart · Tunisie",
+    "desc": {
+      "fr": "Amélioration de RedBoost avec de nouvelles fonctionnalités post-PFE. Déploiement en production. Accompagnement des entrepreneurs et coachs dans l'adoption de l'outil.",
+      "en": "Enhanced RedBoost with new features post-graduation. Executed production deployment. Onboarded entrepreneurs and coaches into the platform.",
+      "ar": "تحسين منصة RedBoost بميزات جديدة بعد التخرج. تنفيذ نشر الإنتاج وإعداد رواد الأعمال والمدربين."
+    },
+    "impact": { "fr": "Adoption réussie comme solution opérationnelle", "en": "Successful platform adoption as operational solution", "ar": "اعتماد ناجح للمنصة" }
+  },
+  {
+    "id": "pfe",
+    "icon": "🎓",
+    "date": { "fr": "Déc 2024–Juin 2025", "en": "Dec 2024–Jun 2025", "ar": "ديسمبر 2024–يونيو 2025" },
+    "role": { "fr": "Développeur Full-stack — PFE RedBoost", "en": "Full-stack Developer — PFE RedBoost", "ar": "مطور فول-ستاك — مشروع التخرج RedBoost" },
+    "company": "Esprit · Tunisie",
+    "desc": {
+      "fr": "Conception et développement de RedBoost, plateforme reliant entrepreneurs, coachs et investisseurs. Modules : profils, messagerie interne, suivi sessions coaching, connexions investisseurs.",
+      "en": "Designed and developed RedBoost, connecting entrepreneurs, coaches, and investors. Built core modules: user profiles, messaging, coaching session tracking, investor connections.",
+      "ar": "تصميم وتطوير RedBoost التي تربط رواد الأعمال والمدربين والمستثمرين."
+    },
+    "impact": { "fr": "Meilleur accès aux ressources pour les startups", "en": "Improved resource access for startups", "ar": "تحسين الوصول إلى الموارد للشركات الناشئة" }
+  },
+  {
+    "id": "etafakna",
+    "icon": "🎨",
+    "date": { "fr": "Juin–Août 2024", "en": "Jun–Aug 2024", "ar": "يونيو–أغسطس 2024" },
+    "role": { "fr": "Développeuse Frontend", "en": "Frontend Developer", "ar": "مطورة واجهة أمامية" },
+    "company": "E-Tafakna · Tunisie",
+    "desc": {
+      "fr": "Conception et développement d'une landing page responsive avec UX/UI optimisée (Tailwind CSS). Mise en valeur des services de la société.",
+      "en": "Designed and developed a responsive landing page with optimized UX/UI using Tailwind CSS.",
+      "ar": "تصميم وتطوير صفحة هبوط متجاوبة مع تحسين تجربة المستخدم باستخدام Tailwind CSS."
+    },
+    "impact": { "fr": "Meilleure visibilité en ligne et taux de conversion", "en": "Improved online visibility and conversion rates", "ar": "تحسين الظهور على الإنترنت ومعدلات التحويل" }
+  },
+  {
+    "id": "cpg",
+    "icon": "🏭",
+    "date": { "fr": "Juin 2023–Août 2024", "en": "Jun 2023–Aug 2024", "ar": "يونيو 2023–أغسطس 2024" },
+    "role": { "fr": "Développeuse Full-stack", "en": "Full-stack Developer", "ar": "مطورة فول-ستاك" },
+    "company": "Compagnie des Phosphates de Gafsa (CPG) · Gafsa",
+    "desc": {
+      "fr": "Développement d'une plateforme RH pour le suivi des employés et retraités par statut, département et localisation. Filtres avancés et exports pour automatiser le suivi administratif.",
+      "en": "Built an HR platform to track employees and retirees by status, department, and location. Advanced filters and exports to automate administrative tracking.",
+      "ar": "بناء منصة موارد بشرية لتتبع الموظفين والمتقاعدين مع فلاتر متقدمة وتصدير البيانات."
+    },
+    "impact": { "fr": "Gain de temps pour l'équipe RH, meilleure traçabilité", "en": "Time saved for HR team, better file traceability", "ar": "توفير الوقت لفريق الموارد البشرية وتحسين تتبع الملفات" }
+  },
+  {
+    "id": "tactic",
+    "icon": "🛠️",
+    "date": { "fr": "Fév–Juil 2022", "en": "Feb–Jul 2022", "ar": "فبراير–يوليو 2022" },
+    "role": { "fr": "Développeuse Logiciel", "en": "Software Developer", "ar": "مطورة برمجيات" },
+    "company": "Tac Tic · Tunisie",
+    "desc": {
+      "fr": "Contribution à une plateforme de gestion des réclamations clients et employés. Conception d'un système de suivi avec retour sur les délais de réponse.",
+      "en": "Contributed to a customer and employee complaint management platform. Designed a tracking system with feedback on response times.",
+      "ar": "المساهمة في منصة إدارة شكاوى العملاء والموظفين مع نظام تتبع."
+    },
+    "impact": { "fr": "Meilleure qualité support, délais réduits", "en": "Enhanced support quality, reduced resolution times", "ar": "تحسين جودة الدعم وتقليل أوقات الحل" }
+  }
+]

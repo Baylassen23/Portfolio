@@ -1,0 +1,66 @@
+{
+  "nav": {
+    "skills": "Compétences",
+    "experience": "Expérience",
+    "projects": "Projets",
+    "contact": "Me contacter",
+    "hire": "M'embaucher"
+  },
+  "hero": {
+    "badge": "Ouverte aux opportunités",
+    "title1": "Ingénieure",
+    "title2": "Full-stack &",
+    "title3": "DevOps",
+    "sub": "Bonjour, je suis <strong>Elabed Baylassen</strong> — je construis des applications web scalables et automatise les pipelines CI/CD pour livrer plus vite et avec moins d'erreurs. Basée à Ariana, Tunisie.",
+    "cta_work": "Voir mes projets",
+    "cta_contact": "Me contacter",
+    "cta_resume": "Télécharger mon CV",
+    "stat1_num": "5+",
+    "stat1_label": "Projets livrés",
+    "stat2_num": "4+",
+    "stat2_label": "Ans d'expérience",
+    "stat3_num": "10+",
+    "stat3_label": "Technologies"
+  },
+  "skills": {
+    "label": "Ce que j'apporte",
+    "title": "Stack Technique"
+  },
+  "experience": {
+    "label": "Où j'ai travaillé",
+    "title": "Expérience Professionnelle",
+    "impact": "Impact"
+  },
+  "projects": {
+    "label": "Ce que j'ai construit",
+    "title": "Projets",
+    "preview": "Aperçu",
+    "tech": "Technologies"
+  },
+  "education": {
+    "label": "Formation académique",
+    "title": "Éducation",
+    "lang_label": "Langues",
+    "native": "Natif · C2",
+    "b2": "Professionnel · B2"
+  },
+  "contact": {
+    "label": "Travaillons ensemble",
+    "title": "Me contacter",
+    "sub": "Je recherche activement un poste junior Full-stack ou DevOps. Si vous pensez que je correspond à votre besoin, je serais ravie d'échanger.",
+    "name": "Votre nom",
+    "email": "Votre email",
+    "company": "Entreprise (optionnel)",
+    "subject": "Sujet",
+    "message": "Votre message",
+    "send": "Envoyer le message",
+    "sending": "Envoi en cours...",
+    "success": "Message envoyé ! Je vous répondrai sous 24h.",
+    "error": "Erreur d'envoi. Veuillez réessayer ou m'écrire directement.",
+    "or": "ou contactez-moi directement"
+  },
+  "footer": {
+    "built": "Conçu & développé par",
+    "open": "Ouvert au remote"
+  }
+}
