@@ -36,7 +36,7 @@ export default function Education() {
             }}>{e.icon}</div>
             <div>
               <div style={{ fontSize: '0.75rem', color: 'var(--accent2)', fontWeight: 600, letterSpacing: '0.05em', textTransform: 'uppercase', marginBottom: '0.2rem' }}>{e.date[lang]}</div>
-              <div style={{ fontFamily: 'Syne, sans-serif', fontWeight: 700, fontSize: '1rem', marginBottom: '0.2rem' }}>{e.degree[lang]}</div>
+              <div style={{ fontFamily: 'Poppins, sans-serif', fontWeight: 700, fontSize: '1rem', marginBottom: '0.2rem' }}>{e.degree[lang]}</div>
               <div style={{ fontSize: '0.85rem', color: 'var(--muted)' }}>{e.school}</div>
             </div>
           </div>

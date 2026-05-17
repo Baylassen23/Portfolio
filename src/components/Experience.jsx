@@ -43,7 +43,7 @@ function TimelineItem({ exp, lang, t, delay }) {
         <div style={{ fontSize: '0.75rem', color: 'var(--accent)', fontWeight: 600, letterSpacing: '0.05em', textTransform: 'uppercase', marginBottom: '0.3rem' }}>
           {exp.date[lang]}
         </div>
-        <div style={{ fontFamily: 'Syne, sans-serif', fontWeight: 700, fontSize: '1.1rem', marginBottom: '0.15rem' }}>
+        <div style={{ fontFamily: 'Poppins, sans-serif', fontWeight: 700, fontSize: '1.1rem', marginBottom: '0.15rem' }}>
           {exp.role[lang]}
         </div>
         <div style={{ fontSize: '0.85rem', color: 'var(--muted)', marginBottom: '0.8rem' }}>

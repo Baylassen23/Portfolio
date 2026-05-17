@@ -1,137 +1,91 @@
+import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
+import avatar from '../assets/baylassen-avatar.jpg'
 
-export default function Hero() {
+export default function Hero({ soundOn, onToggleSound }) {
   const { t } = useTranslation()
+  const [spark, setSpark] = useState(false)
+  const [tilt, setTilt] = useState({ x: 0, y: 0 })
+
+  const moveAvatar = (event) => {
+    const rect = event.currentTarget.getBoundingClientRect()
+    const x = ((event.clientX - rect.left) / rect.width - 0.5) * 16
+    const y = ((event.clientY - rect.top) / rect.height - 0.5) * -16
+    setTilt({ x: y.toFixed(2), y: x.toFixed(2) })
+  }
+
+  const wakeAvatar = () => {
+    setSpark(true)
+    window.setTimeout(() => setSpark(false), 900)
+  }
 
   return (
-    <section style={{
-      minHeight: '100vh',
-      display: 'flex', alignItems: 'center',
-      padding: '8rem 5vw 5rem',
-      position: 'relative', overflow: 'hidden',
-    }}>
-      {/* Background effects */}
-      <div style={{
-        position: 'absolute', inset: 0, zIndex: 0,
-        background: `
-          radial-gradient(ellipse 80% 60% at 60% 40%, rgba(124,106,247,0.12) 0%, transparent 60%),
-          radial-gradient(ellipse 60% 50% at 80% 80%, rgba(78,205,196,0.08) 0%, transparent 60%),
-          radial-gradient(ellipse 40% 40% at 20% 20%, rgba(247,201,72,0.05) 0%, transparent 60%)
-        `,
-      }} />
-      <div style={{
-        position: 'absolute', inset: 0, zIndex: 0,
-        backgroundImage: `
-          linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
-          linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px)
-        `,
-        backgroundSize: '60px 60px',
-        maskImage: 'radial-gradient(ellipse 80% 80% at 50% 50%, black, transparent)',
-        WebkitMaskImage: 'radial-gradient(ellipse 80% 80% at 50% 50%, black, transparent)',
-      }} />
+    <section className="hero">
+      <div className="hero-grid">
+        <div className="hero-copy">
+          <div className="hero-badge">
+            <span />
+            {t('hero.badge')}
+          </div>
 
-      <div style={{ position: 'relative', zIndex: 1, maxWidth: '750px' }}>
-        {/* Badge */}
-        <div style={{
-          display: 'inline-flex', alignItems: 'center', gap: '0.5rem',
-          background: 'rgba(124,106,247,0.12)',
-          border: '1px solid rgba(124,106,247,0.3)',
-          color: '#a89cf7',
-          padding: '0.4rem 1rem', borderRadius: '100px',
-          fontSize: '0.8rem', fontWeight: 500, letterSpacing: '0.05em',
-          marginBottom: '1.8rem',
-          animation: 'fadeUp 0.6s ease both',
-        }}>
-          <span style={{
-            width: 6, height: 6, borderRadius: '50%',
-            background: 'var(--accent)', display: 'inline-block',
-            animation: 'pulse 2s infinite',
-          }} />
-          {t('hero.badge')}
+          <p className="hero-kicker">A path from Gafsa to shipped products</p>
+          <h2>I turn ideas into products that feel clear, useful, and alive.</h2>
+
+          <p
+            className="hero-sub"
+            dangerouslySetInnerHTML={{ __html: t('hero.sub') }}
+          />
+
+          <div className="hero-actions">
+            <a href="#story" className="btn-primary">Follow my path</a>
+            <button className="btn-outline" type="button" onClick={onToggleSound}>
+              {soundOn ? 'Silence the mood' : 'Play soft mood'}
+            </button>
+            <a href="/resume.pdf" download className="btn-outline">{t('hero.cta_resume')}</a>
+          </div>
+
+          <div className="proof-strip">
+            <span>Frontend that feels intentional</span>
+            <span>Backend that holds up</span>
+            <span>DevOps that ships calmly</span>
+          </div>
         </div>
 
-        {/* Title */}
-        <h1 style={{
-          fontFamily: 'Syne, sans-serif', fontWeight: 800,
-          fontSize: 'clamp(2.8rem, 6vw, 5rem)',
-          lineHeight: 1.05, letterSpacing: '-2px',
-          animation: 'fadeUp 0.6s 0.1s ease both',
-        }}>
-          {t('hero.title2')}{' '}
-          <span style={{
-            background: 'linear-gradient(135deg, #7c6af7 0%, #4ecdc4 100%)',
-            WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent',
-            backgroundClip: 'text',
-          }}>{t('hero.title3')}</span>
-        </h1>
-
-        {/* Subtitle */}
-        <p style={{
-          marginTop: '1.5rem', maxWidth: '540px',
-          color: 'var(--muted)', fontSize: '1.05rem', fontWeight: 300,
-          animation: 'fadeUp 0.6s 0.2s ease both',
-        }}
-          dangerouslySetInnerHTML={{ __html: t('hero.sub') }}
-        />
-
-        {/* CTAs */}
-        <div style={{
-          marginTop: '2.5rem', display: 'flex', gap: '1rem', flexWrap: 'wrap',
-          animation: 'fadeUp 0.6s 0.3s ease both',
-        }}>
-          <a href="#projects" className="btn-primary">{t('hero.cta_work')} ↓</a>
-          <a href="/resume.pdf" download className="btn-outline">
-            ⬇ {t('hero.cta_resume')}
-          </a>
-          <a href="#contact" className="btn-outline">{t('hero.cta_contact')}</a>
-        </div>
-
-        {/* Stats */}
-        <div style={{
-          marginTop: '3.5rem', display: 'flex', gap: '2.5rem', flexWrap: 'wrap',
-          animation: 'fadeUp 0.6s 0.4s ease both',
-        }}>
-          {[
-            { num: t('hero.stat1_num'), label: t('hero.stat1_label') },
-            { num: t('hero.stat2_num'), label: t('hero.stat2_label') },
-            { num: t('hero.stat3_num'), label: t('hero.stat3_label') },
-          ].map((s, i) => (
-            <div key={i} style={{ display: 'flex', flexDirection: 'column' }}>
-              <span style={{
-                fontFamily: 'Syne, sans-serif', fontSize: '2rem',
-                fontWeight: 800, letterSpacing: '-1px',
-                background: 'linear-gradient(135deg, #fff, var(--muted))',
-                WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent',
-                backgroundClip: 'text',
-              }}>{s.num}</span>
-              <span style={{ fontSize: '0.78rem', color: 'var(--muted)', letterSpacing: '0.05em', textTransform: 'uppercase' }}>{s.label}</span>
+        <button
+          className={`avatar-stage ${spark ? 'is-awake' : ''}`}
+          type="button"
+          aria-label="Interact with Baylassen avatar"
+          style={{ '--tilt-x': `${tilt.x}deg`, '--tilt-y': `${tilt.y}deg` }}
+          onPointerMove={moveAvatar}
+          onPointerLeave={() => setTilt({ x: 0, y: 0 })}
+          onClick={wakeAvatar}
+        >
+          <div className="orbit orbit-one" />
+          <div className="orbit orbit-two" />
+          <div className="avatar-card">
+            <img src={avatar} alt="Elabed Baylassen" />
+            <div className="avatar-shine" />
+            <div className="avatar-caption">
+              <span>Tap the portrait</span>
+              <strong>Curiosity is part of the interface</strong>
             </div>
-          ))}
-        </div>
+          </div>
+          <div className="floating-note note-a">learns fast</div>
+          <div className="floating-note note-b">ships clean</div>
+          <div className="floating-note note-c">debugs calmly</div>
+          <div className="spark spark-one" />
+          <div className="spark spark-two" />
+          <div className="spark spark-three" />
+        </button>
       </div>
 
-      {/* Scroll hint */}
-      <div style={{
-        position: 'absolute', bottom: '2.5rem', left: '5vw',
-        display: 'flex', alignItems: 'center', gap: '0.75rem',
-        color: 'var(--muted)', fontSize: '0.78rem', letterSpacing: '0.08em',
-        textTransform: 'uppercase', animation: 'fadeUp 0.6s 0.6s ease both',
-      }}>
-        <div style={{
-          width: 40, height: 1, background: 'var(--muted)',
-          position: 'relative', overflow: 'hidden',
-        }}>
-          <style>{`
-            @keyframes slideLine { to { left: 100%; } }
-          `}</style>
-          <div style={{
-            position: 'absolute', top: 0, left: '-100%',
-            width: '100%', height: '100%',
-            background: 'var(--accent)',
-            animation: 'slideLine 1.5s infinite',
-          }} />
+      <div className="hero-bottom">
+        <div className="hero-stats">
+          <div><strong>{t('hero.stat1_num')}</strong><span>{t('hero.stat1_label')}</span></div>
+          <div><strong>{t('hero.stat2_num')}</strong><span>{t('hero.stat2_label')}</span></div>
+          <div><strong>{t('hero.stat3_num')}</strong><span>{t('hero.stat3_label')}</span></div>
         </div>
-        Scroll
+        <a href="#contact" className="quiet-link">{t('hero.cta_contact')}</a>
       </div>
     </section>
   )
