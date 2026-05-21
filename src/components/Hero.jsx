@@ -28,8 +28,8 @@ export default function Hero({ soundOn, onToggleSound }) {
             {t('hero.badge')}
           </div>
 
-          <p className="hero-kicker">A path from Gafsa to shipped products</p>
-          <h2>I turn ideas into products that feel clear, useful, and alive.</h2>
+          <p className="hero-kicker">{t('hero.kicker')}</p>
+          <h2>{t('hero.headline')}</h2>
 
           <p
             className="hero-sub"
@@ -37,24 +37,25 @@ export default function Hero({ soundOn, onToggleSound }) {
           />
 
           <div className="hero-actions">
-            <a href="#story" className="btn-primary">Follow my path</a>
+            <a href="#story" className="btn-primary">{t('hero.cta_story')}</a>
             <button className="btn-outline" type="button" onClick={onToggleSound}>
-              {soundOn ? 'Silence the mood' : 'Play soft mood'}
+              {soundOn ? t('hero.sound_off') : t('hero.sound_on')}
             </button>
-            <a href="/resume.pdf" download className="btn-outline">{t('hero.cta_resume')}</a>
+            <a href="/cv/Elabed_Baylassen_CV_FR.pdf" download className="btn-outline">{t('hero.cta_cv_fr')}</a>
+            <a href="/cv/Elabed_Baylassen_Resume_EN.pdf" download className="btn-outline">{t('hero.cta_cv_en')}</a>
           </div>
 
           <div className="proof-strip">
-            <span>Frontend that feels intentional</span>
-            <span>Backend that holds up</span>
-            <span>DevOps that ships calmly</span>
+            <span>{t('hero.proof_frontend')}</span>
+            <span>{t('hero.proof_backend')}</span>
+            <span>{t('hero.proof_devops')}</span>
           </div>
         </div>
 
         <button
           className={`avatar-stage ${spark ? 'is-awake' : ''}`}
           type="button"
-          aria-label="Interact with Baylassen avatar"
+          aria-label={t('hero.avatar_label')}
           style={{ '--tilt-x': `${tilt.x}deg`, '--tilt-y': `${tilt.y}deg` }}
           onPointerMove={moveAvatar}
           onPointerLeave={() => setTilt({ x: 0, y: 0 })}
@@ -66,13 +67,13 @@ export default function Hero({ soundOn, onToggleSound }) {
             <img src={avatar} alt="Elabed Baylassen" />
             <div className="avatar-shine" />
             <div className="avatar-caption">
-              <span>Tap the portrait</span>
-              <strong>Curiosity is part of the interface</strong>
+              <span>{t('hero.avatar_hint')}</span>
+              <strong>{t('hero.avatar_caption')}</strong>
             </div>
           </div>
-          <div className="floating-note note-a">learns fast</div>
-          <div className="floating-note note-b">ships clean</div>
-          <div className="floating-note note-c">debugs calmly</div>
+          <div className="floating-note note-a">{t('hero.note_a')}</div>
+          <div className="floating-note note-b">{t('hero.note_b')}</div>
+          <div className="floating-note note-c">{t('hero.note_c')}</div>
           <div className="spark spark-one" />
           <div className="spark spark-two" />
           <div className="spark spark-three" />

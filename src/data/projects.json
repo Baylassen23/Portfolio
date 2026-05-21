@@ -1,20 +1,92 @@
 [
   {
+    "id": "sms-api-docs",
+    "icon": "API",
+    "color": "blue",
+    "year": { "fr": "Déc 2025-Présent", "en": "Dec 2025-Present", "ar": "Dec 2025-Present" },
+    "title": {
+      "fr": "Documentation et Tests API SMS",
+      "en": "SMS API Documentation and Testing",
+      "ar": "SMS API Documentation and Testing"
+    },
+    "description": {
+      "fr": "Creation et maintenance de documentation technique pour des APIs SMS avec Docusaurus. Tests, validation et depannage des services REST afin d'ameliorer l'utilisabilite et l'accessibilite de la documentation.",
+      "en": "Created and maintained technical documentation for SMS APIs using Docusaurus. Performed API testing, validation, and troubleshooting for REST-based SMS services to improve usability and documentation accessibility.",
+      "ar": "Created and maintained technical documentation for SMS APIs using Docusaurus, with API testing, validation, and troubleshooting."
+    },
+    "stack": ["Docusaurus", "REST API", "QA Testing", "Swagger", "Postman"],
+    "impact": {
+      "fr": "APIs plus faciles a tester, comprendre et integrer",
+      "en": "Clearer API usage, testing, and integration for technical users",
+      "ar": "Clearer API usage and integration"
+    },
+    "previewUrl": "",
+    "githubUrl": "https://github.com/baylassen-elabed"
+  },
+  {
+    "id": "gitlab-devops",
+    "icon": "CI",
+    "color": "amber",
+    "year": { "fr": "Fév 2026-Présent", "en": "Feb 2026-Present", "ar": "Feb 2026-Present" },
+    "title": {
+      "fr": "Automatisation DevOps GitLab CI",
+      "en": "DevOps Automation Project",
+      "ar": "DevOps Automation Project"
+    },
+    "description": {
+      "fr": "Pipeline CI/CD avec GitLab CI, Docker, tests automatises et analyse qualite via SonarQube. Tableaux de bord Grafana pour le suivi de performance et organisation des tests fonctionnels avec ClickUp.",
+      "en": "Built a CI/CD pipeline using GitLab CI with automated deployment and testing workflows. Integrated unit testing, functional testing, SonarQube quality analysis, Docker, Grafana dashboards, and ClickUp workflow tracking.",
+      "ar": "Built a CI/CD pipeline with GitLab CI, Docker, SonarQube, Grafana, and ClickUp workflow tracking."
+    },
+    "stack": ["GitLab CI", "Docker", "SonarQube", "Grafana", "ClickUp"],
+    "impact": {
+      "fr": "Livraison plus automatisee avec suivi qualite et performance",
+      "en": "More automated delivery with quality and performance visibility",
+      "ar": "More automated delivery with quality visibility"
+    },
+    "previewUrl": "",
+    "githubUrl": "https://github.com/baylassen-elabed"
+  },
+  {
+    "id": "support-ai-agent",
+    "icon": "AI",
+    "color": "teal",
+    "year": { "fr": "Mar 2026-Présent", "en": "Mar 2026-Present", "ar": "Mar 2026-Present" },
+    "title": {
+      "fr": "Automatisation du Support Technique",
+      "en": "Technical Support Process Automation",
+      "ar": "Technical Support Process Automation"
+    },
+    "description": {
+      "fr": "Support technique et depannage pour les clients de la plateforme, avec encadrement d'un stagiaire sur le developpement d'un agent IA destine a automatiser les processus de support.",
+      "en": "Provided technical support and troubleshooting for platform clients while supervising an intern building an AI agent to automate support processes and improve issue handling.",
+      "ar": "Provided technical support while supervising development of an AI agent for support process automation."
+    },
+    "stack": ["AI Agent", "Technical Support", "Process Automation", "QA"],
+    "impact": {
+      "fr": "Traitement des incidents plus efficace et support mieux structure",
+      "en": "Improved support efficiency and issue handling",
+      "ar": "Improved support efficiency and issue handling"
+    },
+    "previewUrl": "",
+    "githubUrl": "https://github.com/baylassen-elabed"
+  },
+  {
     "id": "redboost",
     "icon": "🚀",
     "color": "purple",
-    "year": "2024–2025",
+    "year": { "fr": "2024-2025", "en": "2024-2025", "ar": "2024-2025" },
     "title": {
       "fr": "RedBoost — Plateforme Startup",
       "en": "RedBoost — Startup Platform",
       "ar": "ريدبوست — منصة الشركات الناشئة"
     },
     "description": {
-      "fr": "Plateforme full-stack reliant entrepreneurs, coachs et investisseurs. Système de coaching personnalisé pour startups aux stades idéation, lancement et croissance. Modules : gestion de profils, messagerie interne, suivi des sessions, connexions investisseurs.",
-      "en": "Full-stack platform connecting entrepreneurs, coaches and investors. Personalized coaching for startups at ideation, launch and growth stages. Modules: profiles, messaging, coaching sessions, investor connections.",
+      "fr": "Plateforme full-stack reliant entrepreneurs, coachs et investisseurs. Système de coaching personnalisé pour startups aux stades idéation, lancement et croissance. Modules : gestion de profils, messagerie interne, suivi des sessions, connexions investisseurs. Pipeline DevOps et déploiement en production.",
+      "en": "Full-stack platform connecting entrepreneurs, coaches and investors. Personalized coaching for startups at ideation, launch and growth stages. Modules: profiles, messaging, coaching sessions, investor connections. DevOps pipeline and production deployment.",
       "ar": "منصة فول-ستاك تربط رواد الأعمال والمدربين والمستثمرين. نظام توجيه مخصص للشركات الناشئة في مراحل التفكير والإطلاق والنمو."
     },
-    "stack": ["Full-stack", "Spring Boot", "Angular", "PostgreSQL"],
+    "stack": ["Full-stack", "Spring Boot", "Angular", "PostgreSQL", "DevOps"],
     "impact": {
       "fr": "Adoption réussie comme solution opérationnelle",
       "en": "Successful adoption as an operational solution",
@@ -27,7 +99,7 @@
     "id": "dental",
     "icon": "🦷",
     "color": "teal",
-    "year": "2024–2025",
+    "year": { "fr": "2024-2025", "en": "2024-2025", "ar": "2024-2025" },
     "title": {
       "fr": "Gestion Prothésistes Dentaires",
       "en": "Dental Prosthetists Platform",
@@ -51,7 +123,7 @@
     "id": "devops",
     "icon": "⚙️",
     "color": "amber",
-    "year": "Oct–Nov 2024",
+    "year": { "fr": "Oct-Nov 2024", "en": "Oct-Nov 2024", "ar": "Oct-Nov 2024" },
     "title": {
       "fr": "Pipeline CI/CD DevOps",
       "en": "DevOps CI/CD Pipeline",
@@ -75,7 +147,7 @@
     "id": "fitness",
     "icon": "🏋️",
     "color": "green",
-    "year": "Oct–Nov 2024",
+    "year": { "fr": "Oct-Nov 2024", "en": "Oct-Nov 2024", "ar": "Oct-Nov 2024" },
     "title": {
       "fr": "Fitness Hub — App Mobile",
       "en": "Fitness Hub — Mobile App",
@@ -99,7 +171,7 @@
     "id": "events",
     "icon": "🎭",
     "color": "coral",
-    "year": "Fév–Mai 2023",
+    "year": { "fr": "Fév-Mai 2023", "en": "Feb-May 2023", "ar": "Feb-May 2023" },
     "title": {
       "fr": "Gestion Événements Artistiques",
       "en": "Artistic Events Manager",
@@ -123,7 +195,7 @@
     "id": "internship",
     "icon": "📋",
     "color": "blue",
-    "year": "Fév–Avr 2023",
+    "year": { "fr": "Fév-Avr 2023", "en": "Feb-Apr 2023", "ar": "Feb-Apr 2023" },
     "title": {
       "fr": "Système Gestion Stages",
       "en": "Internship Management System",

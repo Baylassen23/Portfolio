@@ -1,30 +1,50 @@
 {
   "nav": {
+    "story": "Story",
     "skills": "Skills",
     "experience": "Experience",
     "projects": "Projects",
     "contact": "Contact",
-    "hire": "Hire me"
+    "hire": "Hire me",
+    "toggle_sound": "Toggle ambient sound",
+    "toggle_theme": "Toggle color theme",
+    "change_language": "Change language"
   },
   "hero": {
     "badge": "Open to opportunities",
+    "kicker": "A path from Gafsa to shipped products",
+    "headline": "I turn ideas into products that feel clear, useful, and alive.",
     "title1": "Software",
     "title2": "Full-stack &",
     "title3": "DevOps Engineer",
-    "sub": "Hi, I'm <strong>Elabed Baylassen</strong> — I build scalable web applications and automate CI/CD pipelines that ship faster and break less. Based in Ariana, Tunisia.",
+    "sub": "Hi, I'm <strong>Elabed Baylassen</strong> - I build scalable web applications and automate CI/CD pipelines that ship faster and break less. Based in Ariana, Tunisia.",
     "cta_work": "View my work",
+    "cta_story": "Follow my path",
     "cta_contact": "Get in touch",
     "cta_resume": "Download Resume",
+    "cta_cv_fr": "CV French",
+    "cta_cv_en": "Resume English",
+    "sound_on": "Play soft mood",
+    "sound_off": "Silence the mood",
+    "proof_frontend": "Frontend that feels intentional",
+    "proof_backend": "Backend that holds up",
+    "proof_devops": "DevOps that ships calmly",
+    "avatar_label": "Interact with Baylassen avatar",
+    "avatar_hint": "Tap the portrait",
+    "avatar_caption": "Curiosity is part of the interface",
+    "note_a": "learns fast",
+    "note_b": "ships clean",
+    "note_c": "debugs calmly",
     "stat1_num": "5+",
     "stat1_label": "Projects shipped",
-    "stat2_num": "4+",
-    "stat2_label": "Years experience",
+    "stat2_num": "1+",
+    "stat2_label": "Year experience",
     "stat3_num": "10+",
     "stat3_label": "Technologies"
   },
   "skills": {
-    "label": "What I bring to the table",
-    "title": "Technical Stack"
+    "label": "How I build",
+    "title": "Not a stack list. A way of moving from idea to shipped product."
   },
   "experience": {
     "label": "Where I've worked",
@@ -32,8 +52,9 @@
     "impact": "Impact"
   },
   "projects": {
-    "label": "Things I've built",
-    "title": "Projects",
+    "label": "Selected work",
+    "title": "Projects as proof: each one solved a different kind of mess.",
+    "impact": "Impact",
     "preview": "Preview",
     "tech": "Tech Stack"
   },
@@ -41,18 +62,27 @@
     "label": "Academic background",
     "title": "Education",
     "lang_label": "Languages",
-    "native": "Native · C2",
-    "b2": "Professional · B2"
+    "native": "Native - C2",
+    "b2": "Professional - B2"
   },
   "contact": {
     "label": "Let's work together",
     "title": "Get in touch",
+    "heading": "Let the next message be the start of something useful.",
     "sub": "I'm actively looking for a junior Full-stack or DevOps position. If you think I'd be a good fit, I'd love to hear from you.",
+    "email_label": "Email",
+    "phone_label": "Phone availability",
+    "phone_time": "1 PM - 2 PM, Saturday and Sunday",
+    "panel_title": "Opportunity note",
+    "ready": "Ready",
+    "sending_short": "Sending",
+    "sent": "Sent",
     "name": "Your name",
     "email": "Your email",
     "company": "Company (optional)",
     "subject": "Subject",
     "message": "Your message",
+    "message_placeholder": "Tell me about the role, product, team, or problem.",
     "send": "Send message",
     "sending": "Sending...",
     "success": "Message sent! I'll get back to you within 24h.",
@@ -61,6 +91,7 @@
   },
   "footer": {
     "built": "Designed & built by",
+    "location": "Ariana, Tunisia",
     "open": "Open to remote"
   }
 }

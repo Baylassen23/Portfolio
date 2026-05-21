@@ -1,39 +1,60 @@
 {
   "nav": {
+    "story": "Parcours",
     "skills": "Compétences",
     "experience": "Expérience",
     "projects": "Projets",
     "contact": "Me contacter",
-    "hire": "M'embaucher"
+    "hire": "M'embaucher",
+    "toggle_sound": "Activer ou couper l'ambiance sonore",
+    "toggle_theme": "Changer le thème",
+    "change_language": "Changer la langue"
   },
   "hero": {
     "badge": "Ouverte aux opportunités",
+    "kicker": "Un parcours de Gafsa vers des produits livrés",
+    "headline": "Je transforme les idées en produits clairs, utiles et vivants.",
     "title1": "Ingénieure",
     "title2": "Full-stack &",
     "title3": "DevOps",
-    "sub": "Bonjour, je suis <strong>Elabed Baylassen</strong> — je construis des applications web scalables et automatise les pipelines CI/CD pour livrer plus vite et avec moins d'erreurs. Basée à Ariana, Tunisie.",
+    "sub": "Bonjour, je suis <strong>Elabed Baylassen</strong> - je construis des applications web scalables et j'automatise les pipelines CI/CD pour livrer plus vite et avec moins d'erreurs. Basée à Ariana, Tunisie.",
     "cta_work": "Voir mes projets",
+    "cta_story": "Voir mon parcours",
     "cta_contact": "Me contacter",
     "cta_resume": "Télécharger mon CV",
+    "cta_cv_fr": "CV Français",
+    "cta_cv_en": "Resume Anglais",
+    "sound_on": "Lancer l'ambiance",
+    "sound_off": "Couper l'ambiance",
+    "proof_frontend": "Frontend clair et intentionnel",
+    "proof_backend": "Backend fiable",
+    "proof_devops": "DevOps pour livrer sereinement",
+    "avatar_label": "Interagir avec le portrait de Baylassen",
+    "avatar_hint": "Touchez le portrait",
+    "avatar_caption": "La curiosité fait partie de l'interface",
+    "note_a": "apprend vite",
+    "note_b": "livre proprement",
+    "note_c": "débugue calmement",
     "stat1_num": "5+",
     "stat1_label": "Projets livrés",
-    "stat2_num": "4+",
-    "stat2_label": "Ans d'expérience",
+    "stat2_num": "1+",
+    "stat2_label": "An d'expérience",
     "stat3_num": "10+",
     "stat3_label": "Technologies"
   },
   "skills": {
-    "label": "Ce que j'apporte",
-    "title": "Stack Technique"
+    "label": "Ma manière de construire",
+    "title": "Pas une simple liste de stacks. Une façon de passer d'une idée à un produit livré."
   },
   "experience": {
     "label": "Où j'ai travaillé",
-    "title": "Expérience Professionnelle",
+    "title": "Expérience professionnelle",
     "impact": "Impact"
   },
   "projects": {
-    "label": "Ce que j'ai construit",
-    "title": "Projets",
+    "label": "Travaux sélectionnés",
+    "title": "Des projets concrets, chacun lié à un problème différent.",
+    "impact": "Impact",
     "preview": "Aperçu",
     "tech": "Technologies"
   },
@@ -41,18 +62,27 @@
     "label": "Formation académique",
     "title": "Éducation",
     "lang_label": "Langues",
-    "native": "Natif · C2",
-    "b2": "Professionnel · B2"
+    "native": "Natif - C2",
+    "b2": "Professionnel - B2"
   },
   "contact": {
     "label": "Travaillons ensemble",
     "title": "Me contacter",
-    "sub": "Je recherche activement un poste junior Full-stack ou DevOps. Si vous pensez que je correspond à votre besoin, je serais ravie d'échanger.",
+    "heading": "Le prochain message peut être le début de quelque chose d'utile.",
+    "sub": "Je recherche activement un poste junior Full-stack ou DevOps. Si mon profil correspond à votre besoin, je serais ravie d'échanger.",
+    "email_label": "Email",
+    "phone_label": "Disponibilité téléphone",
+    "phone_time": "13h - 14h, samedi et dimanche",
+    "panel_title": "Message d'opportunité",
+    "ready": "Prêt",
+    "sending_short": "Envoi",
+    "sent": "Envoyé",
     "name": "Votre nom",
     "email": "Votre email",
     "company": "Entreprise (optionnel)",
     "subject": "Sujet",
     "message": "Votre message",
+    "message_placeholder": "Parlez-moi du poste, du produit, de l'équipe ou du problème.",
     "send": "Envoyer le message",
     "sending": "Envoi en cours...",
     "success": "Message envoyé ! Je vous répondrai sous 24h.",
@@ -61,6 +91,7 @@
   },
   "footer": {
     "built": "Conçu & développé par",
-    "open": "Ouvert au remote"
+    "location": "Ariana, Tunisie",
+    "open": "Ouverte au remote"
   }
 }

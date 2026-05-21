@@ -10,10 +10,10 @@ export default function Footer() {
     }}>
       <p>
         {t('footer.built')} <strong style={{ color: 'var(--text)' }}>Elabed Baylassen</strong>
-        {' · '}
+        {' - '}
         <a href="mailto:baylassenelabed03@gmail.com" style={{ color: 'var(--accent)' }}>baylassenelabed03@gmail.com</a>
-        {' · '}
-        📍 Ariana, Tunisie · {t('footer.open')}
+        {' - '}
+        {t('footer.location')} - {t('footer.open')}
       </p>
     </footer>
   )

@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react'
+import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
 const FORMSPREE_ID = 'xpqbjded'
@@ -6,19 +6,12 @@ const initialForm = { name: '', email: '', company: '', subject: '', message: ''
 
 export default function Contact() {
   const { t } = useTranslation()
-  const fileRef = useRef()
   const [form, setForm] = useState(initialForm)
-  const [file, setFile] = useState(null)
   const [status, setStatus] = useState('idle')
   const [focused, setFocused] = useState(null)
 
   const handleChange = (event) => {
     setForm((current) => ({ ...current, [event.target.name]: event.target.value }))
-  }
-
-  const handleFile = (event) => {
-    const selectedFile = event.target.files[0]
-    if (selectedFile) setFile(selectedFile)
   }
 
   const handleSubmit = async (event) => {
@@ -28,7 +21,6 @@ export default function Contact() {
     try {
       const data = new FormData()
       Object.entries(form).forEach(([key, value]) => data.append(key, value))
-      if (file) data.append('attachment', file)
 
       const response = await fetch(`https://formspree.io/f/${FORMSPREE_ID}`, {
         method: 'POST',
@@ -39,7 +31,6 @@ export default function Contact() {
       if (response.ok) {
         setStatus('success')
         setForm(initialForm)
-        setFile(null)
       } else {
         setStatus('error')
       }
@@ -53,31 +44,31 @@ export default function Contact() {
       <div className="contact-scene">
         <div className="contact-copy">
           <p className="section-label">{t('contact.label')}</p>
-          <h2>Let the next message be the start of something useful.</h2>
+          <h2>{t('contact.heading')}</h2>
           <p>{t('contact.sub')}</p>
 
           <div className="contact-notes">
             <a href="mailto:baylassenelabed03@gmail.com">
-              <span>Email</span>
+              <span>{t('contact.email_label')}</span>
               <strong>baylassenelabed03@gmail.com</strong>
             </a>
             <a href="tel:+21658844006">
-              <span>Phone availability</span>
+              <span>{t('contact.phone_label')}</span>
               <strong>+216 58 844 006</strong>
-              <small>1 PM - 2 PM, Saturday and Sunday</small>
+              <small>{t('contact.phone_time')}</small>
             </a>
           </div>
         </div>
 
         <div className="contact-panel">
           <div className="contact-panel-top">
-            <span>Opportunity note</span>
-            <span>{status === 'sending' ? 'Sending' : 'Ready'}</span>
+            <span>{t('contact.panel_title')}</span>
+            <span>{status === 'sending' ? t('contact.sending_short') : t('contact.ready')}</span>
           </div>
 
           {status === 'success' ? (
             <div className="contact-success">
-              <span>Sent</span>
+              <span>{t('contact.sent')}</span>
               <strong>{t('contact.success')}</strong>
             </div>
           ) : (
@@ -100,21 +91,14 @@ export default function Contact() {
                   onChange={handleChange}
                   required
                   rows={5}
-                  placeholder="Tell me about the role, product, team, or problem."
+                  placeholder={t('contact.message_placeholder')}
                   className={focused === 'message' ? 'is-focused' : ''}
                   onFocus={() => setFocused('message')}
                   onBlur={() => setFocused(null)}
                 />
               </label>
 
-              <input ref={fileRef} type="file" accept=".pdf,.doc,.docx,.txt" onChange={handleFile} hidden />
-
               <div className="contact-form-bottom">
-                <button className="file-button" type="button" onClick={() => fileRef.current.click()}>
-                  <span>{file ? file.name : 'Attach file'}</span>
-                  {file ? <small onClick={(event) => { event.stopPropagation(); setFile(null) }}>Remove</small> : <small>Optional</small>}
-                </button>
-
                 <button type="submit" disabled={status === 'sending'} className="btn-primary contact-submit">
                   {status === 'sending' ? t('contact.sending') : t('contact.send')}
                 </button>

@@ -58,7 +58,7 @@ function TimelineItem({ exp, lang, t, delay }) {
           background: 'rgba(78,205,196,0.1)', border: '1px solid rgba(78,205,196,0.2)',
           padding: '0.25rem 0.7rem', borderRadius: '100px',
         }}>
-          ✦ {exp.impact[lang]}
+          {t('experience.impact')}: {exp.impact[lang]}
         </div>
       </div>
     </div>

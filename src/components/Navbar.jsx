@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
 const LANGS = [
-  { code: 'fr', label: 'FR', title: 'Francais' },
+  { code: 'fr', label: 'FR', title: 'Français' },
   { code: 'en', label: 'EN', title: 'English' },
   { code: 'ar', label: 'AR', title: 'Arabic' },
 ]
@@ -43,7 +43,7 @@ export default function Navbar({ theme, soundOn, onToggleTheme, onToggleSound })
   }
 
   const navLinks = [
-    { href: '#story', label: 'Story' },
+    { href: '#story', label: t('nav.story') },
     { href: '#skills', label: t('nav.skills') },
     { href: '#experience', label: t('nav.experience') },
     { href: '#projects', label: t('nav.projects') },
@@ -63,10 +63,10 @@ export default function Navbar({ theme, soundOn, onToggleTheme, onToggleSound })
       </ul>
 
       <div className="nav-actions">
-        <button className="icon-button" onClick={onToggleSound} type="button" aria-label="Toggle ambient sound">
+        <button className="icon-button" onClick={onToggleSound} type="button" aria-label={t('nav.toggle_sound')}>
           <Icon name={soundOn ? 'volume' : 'muted'} />
         </button>
-        <button className="icon-button" onClick={onToggleTheme} type="button" aria-label="Toggle color theme">
+        <button className="icon-button" onClick={onToggleTheme} type="button" aria-label={t('nav.toggle_theme')}>
           <Icon name={theme === 'dark' ? 'sun' : 'moon'} />
         </button>
 
@@ -76,7 +76,7 @@ export default function Navbar({ theme, soundOn, onToggleTheme, onToggleSound })
             type="button"
             onClick={() => setLangOpen((open) => !open)}
             aria-expanded={langOpen}
-            aria-label="Change language"
+            aria-label={t('nav.change_language')}
           >
             <Icon name="globe" />
             <span>{activeLang.label}</span>

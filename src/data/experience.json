@@ -1,5 +1,18 @@
 [
   {
+    "id": "tunisie-sms",
+    "icon": "API",
+    "date": { "fr": "Déc 2025-Présent", "en": "Dec 2025-Present", "ar": "Dec 2025-Present" },
+    "role": { "fr": "QA Tester, Support Technique & Documentation API", "en": "QA Tester, Technical Support & API Documentation", "ar": "QA Tester, Technical Support & API Documentation" },
+    "company": "Tunisie SMS - Tunis",
+    "desc": {
+      "fr": "Tests QA et validation des fonctionnalites et APIs SMS. Creation et maintenance de la documentation API avec Docusaurus. Support technique et depannage client en collaboration avec les equipes developpement et DevOps.",
+      "en": "Performed QA testing and validation of SMS platform features and APIs. Created and maintained SMS API documentation with Docusaurus, provided client troubleshooting support, and worked with development and DevOps teams to improve reliability.",
+      "ar": "Performed QA testing and validation of SMS platform features and APIs. Created and maintained SMS API documentation with Docusaurus and provided client technical support."
+    },
+    "impact": { "fr": "Documentation plus accessible et meilleure fiabilite de la plateforme", "en": "Improved API usability, documentation access, and platform reliability", "ar": "Improved API usability and platform reliability" }
+  },
+  {
     "id": "redstart",
     "icon": "💼",
     "date": { "fr": "Juin–Sep 2025", "en": "Jun–Sep 2025", "ar": "يونيو–سبتمبر 2025" },
@@ -19,8 +32,8 @@
     "role": { "fr": "Développeur Full-stack — PFE RedBoost", "en": "Full-stack Developer — PFE RedBoost", "ar": "مطور فول-ستاك — مشروع التخرج RedBoost" },
     "company": "Esprit · Tunisie",
     "desc": {
-      "fr": "Conception et développement de RedBoost, plateforme reliant entrepreneurs, coachs et investisseurs. Modules : profils, messagerie interne, suivi sessions coaching, connexions investisseurs.",
-      "en": "Designed and developed RedBoost, connecting entrepreneurs, coaches, and investors. Built core modules: user profiles, messaging, coaching session tracking, investor connections.",
+      "fr": "Conception et développement de RedBoost, plateforme reliant entrepreneurs, coachs et investisseurs. Modules : profils, messagerie interne, suivi sessions coaching, connexions investisseurs. Mise en place du pipeline DevOps et déploiement en production.",
+      "en": "Designed and developed RedBoost, connecting entrepreneurs, coaches, and investors. Built core modules: user profiles, messaging, coaching session tracking, investor connections. Set up the DevOps pipeline and handled production deployment.",
       "ar": "تصميم وتطوير RedBoost التي تربط رواد الأعمال والمدربين والمستثمرين."
     },
     "impact": { "fr": "Meilleur accès aux ressources pour les startups", "en": "Improved resource access for startups", "ar": "تحسين الوصول إلى الموارد للشركات الناشئة" }
