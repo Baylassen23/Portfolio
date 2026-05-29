@@ -2,7 +2,7 @@
 
 React + Vite portfolio with i18n (FR/EN/AR), Formspree contact form, resume download, and auto-deploy to Netlify via GitHub Actions.
 
----
+---   
 
 ## ⚡ Quick start (local)
 
